@@ -1,9 +1,9 @@
 # Session 07 - DApps, Wallet & Testnet Transactions
 
-- **Student:** Đỗ Duy Hiếu
-- **GitHub:** https://github.com/<TÊN_GITHUB_CỦA_BẠN>
-- **Submitted:** 2026-12-01
-- **Commit:** https://github.com/<TÊN_GITHUB_CỦA_BẠN>/dev-lock-bootcamp
+- Student: Đỗ Duy Hiếu
+- GitHub: https://github.com/dhyeu04
+- Submitted: 2026-12-01
+- Commit: https://github.com/<TÊN_GITHUB_CỦA_BẠN>/dev-lock-bootcamp
 
 ---
 
