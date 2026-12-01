@@ -3,8 +3,7 @@
 - Student: Đỗ Duy Hiếu
 - GitHub: https://github.com/dhyeu04
 - Submitted: 2026-12-01
-- Commit: https://github.com/<TÊN_GITHUB_CỦA_BẠN>/dev-lock-bootcamp
-
+- Commit: https://github.com/dhyeu04/dev-lock-bootcamp
 ---
 
 ## 1. Summary
