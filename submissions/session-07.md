@@ -8,7 +8,7 @@
 
 ## 1. Summary
 
-- **Mạng thử nghiệm (Testnet):** <Tự viết bằng lời của bạn: testnet là gì, khác Mainnet ở điểm nào, token thử nghiệm có giá trị thật không, dùng để làm gì.>
+- **Mạng thử nghiệm (Testnet):** <Testnet là gì, khác Mainnet ở điểm nào, token thử nghiệm có giá trị thật không, dùng để làm gì.>
 - **Ví tự lưu ký (Self-custodial Wallet):** <Ví bạn dùng (Eternl, Lace, Nami...), ai giữ khóa bí mật, vì sao không được chia sẻ seed phrase.>
 - **Luồng hoạt động của dApp:**
   1. **Frontend:** <Vai trò của giao diện dApp.>
@@ -71,16 +71,12 @@
 
 1. `01-faucet-success.png`: <Mô tả ảnh>
 
-   ![01](./images/01-faucet-success.png)
 
 2. `02-wallet-transactions.png`: <Mô tả ảnh>
 
-   ![02](./images/02-wallet-transactions.png)
 
 3. `03-dapp-browser.png`: <Mô tả ảnh>
 
-   ![03](./images/03-dapp-browser.png)
 
 4. `04-dapp-connected.png`: <Mô tả ảnh>
 
-   ![04](./images/04-dapp-connected.png)
