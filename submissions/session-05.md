@@ -1,5 +1,5 @@
 
-# SESSION 05 - SMART CONTRACT & DIGITAL ASSETS
+# Session 05 - Smart contract & Digital assets
 
 - Student: Đỗ Duy Hiếu
 - GitHub: https://github.com/dhyeu04
